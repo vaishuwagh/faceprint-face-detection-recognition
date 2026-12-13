@@ -1,4 +1,19 @@
-# Faceprint — Face Detection & Recognition
+# Week 2 Computer Vision Projects
+
+This repository contains four separate demos for the Pynexia Week 2 computer vision assignments. Each project folder has its own README and can run independently.
+
+| Project | Folder | Main technique |
+| --- | --- | --- |
+| Face Detection & Recognition | repository root | OpenCV Haar Cascade + face-api.js embeddings |
+| Emotion Detection | [projects/emotion-detection](projects/emotion-detection) | face-api.js expression classifier |
+| Human Pose Estimation | [projects/human-pose](projects/human-pose) | MediaPipe Pose Landmarker |
+| AI Virtual Mouse | [projects/ai-virtual-mouse](projects/ai-virtual-mouse) | MediaPipe Hands + pinch gesture; optional PyAutoGUI companion |
+
+Open a project's folder and follow its README to run it. Browser demos require localhost or HTTPS and download model assets on first use. The virtual mouse's Python companion only controls the OS pointer when explicitly started with `--enable-system-control`.
+
+---
+
+## Faceprint — Face Detection & Recognition
 
 A browser-based face detection and recognition demo with a local reference gallery. It uses OpenCV.js and OpenCV's pretrained Haar frontal-face cascade to find faces in a webcam stream or uploaded image, and face-api.js's pretrained neural face-recognition model to create 128-value descriptors for reference photos and detected faces. OpenCV draws the bounding boxes; the descriptor matcher adds identity labels.
 
