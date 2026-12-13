@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10151e">
+  <title>Expression Lens · Emotion Detection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="#top"><span class="brand-mark">E</span> Expression Lens</a><span class="badge">COMPUTER VISION · PROJECT 02</span></header>
+    <section class="hero" id="top"><div><p class="eyebrow">FACIAL EXPRESSION ESTIMATES</p><h1>Read the <em>expression.</em></h1><p class="intro">A browser demo that detects faces and estimates visible expression categories with a pretrained neural model.</p><div class="actions"><button id="startCamera" class="button primary">Start camera</button><label class="button secondary file-button">Analyze an image<input id="imageInput" type="file" accept="image/*"></label><button id="stopCamera" class="button quiet" disabled>Stop</button></div><p id="status" class="status">Load the model to begin. Camera access requires localhost or HTTPS.</p></div><div class="hero-note"><span class="note-icon">◉</span><strong>On-device processing</strong><p>Frames stay in this tab. The model downloads from a public CDN on first use.</p></div></section>
+    <section class="workspace"><div class="viewer"><div class="viewer-head"><span>LIVE VIEW</span><span id="mode">READY</span></div><div class="stage" id="stage"><video id="video" autoplay muted playsinline></video><img id="photo" alt="Selected image for expression analysis"><canvas id="overlay"></canvas><div id="empty" class="empty"><span>◎</span><p>Start your camera or choose an image</p></div></div><div class="viewer-foot"><span id="faceCount">No faces detected</span><span>Face detector · Expression classifier</span></div></div><aside class="results"><div class="section-head"><div><p class="eyebrow">CLASSIFICATION</p><h2>Expression scores</h2></div><span class="live-dot"></span></div><p class="muted">Highest scoring expression for each detected face.</p><div id="results" class="result-list"><div class="placeholder">Results will appear here.</div></div><div class="disclaimer"><strong>Interpret with care</strong><p>These are rough visual-expression estimates, not reliable measurements of someone's feelings, personality, or intent.</p></div></aside></section>
+    <footer>Expression Lens · face-api.js · Results are estimates and may be wrong.</footer>
+  </main>
+  <script defer src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/build/commonjs/face-api.min.js"></script>
+  <script defer src="app.js"></script>
+</body>
+</html>
